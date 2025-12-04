@@ -1,0 +1,1112 @@
+/* =====================================
+   RESET Y ESTILOS BASE - ESTILO CUTE
+   ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink-light: #ffd6e7;
+    --pink-medium: #ff9ec5;
+    --pink-dark: #ff7eb3;
+    --blue-light: #a6e3ff;
+    --blue-medium: #7bd3ff;
+    --blue-dark: #4fbfff;
+    --yellow-light: #fff9c4;
+    --yellow-medium: #fff59d;
+    --yellow-dark: #ffef62;
+    --purple-light: #e1bee7;
+    --purple-medium: #ce93d8;
+    --green-light: #c8e6c9;
+    --green-medium: #a5d6a7;
+    --white: #ffffff;
+    --gray-light: #f5f5f5;
+    --gray-medium: #e0e0e0;
+    --text-dark: #5a5a5a;
+    --text-light: #888888;
+    --shadow-cute: 0 4px 15px rgba(255, 126, 179, 0.15);
+    --shadow-hover: 0 8px 25px rgba(255, 126, 179, 0.25);
+    --radius-round: 20px;
+    --radius-medium: 15px;
+    --radius-small: 10px;
+}
+
+body {
+    font-family: 'Nunito', 'Comic Neue', cursive, sans-serif;
+    background: linear-gradient(135deg, var(--pink-light) 0%, var(--blue-light) 100%);
+    color: var(--text-dark);
+    line-height: 1.6;
+    padding: 2rem 1rem;
+    min-height: 100vh;
+    font-size: 16px;
+    background-attachment: fixed;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* =====================================
+   HEADER CUTE
+   ===================================== */
+
+h1 {
+    text-align: center;
+    color: var(--pink-dark);
+    margin-bottom: 1rem;
+    font-size: 2.8rem;
+    font-weight: 800;
+    text-shadow: 3px 3px 0 var(--yellow-medium);
+    position: relative;
+    display: inline-block;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.5rem 2rem;
+    background: var(--white);
+    border-radius: 50px;
+    border: 4px dashed var(--pink-medium);
+    box-shadow: var(--shadow-cute);
+}
+
+h1::before, h1::after {
+    content: '✨';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+}
+
+h1::before {
+    left: 10px;
+}
+
+h1::after {
+    right: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--text-dark);
+    margin-bottom: 3rem;
+    font-size: 1.2rem;
+    font-weight: 400;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 1rem 2rem;
+    background: var(--white);
+    border-radius: var(--radius-medium);
+    border: 3px dotted var(--blue-medium);
+    box-shadow: var(--shadow-cute);
+    position: relative;
+}
+
+.subtitle::before {
+    content: '💭';
+    position: absolute;
+    left: -15px;
+    top: -15px;
+    background: var(--yellow-light);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid var(--yellow-medium);
+    font-size: 1.2rem;
+}
+
+/* =====================================
+   SECCIONES DEMO - ESTILO CUTE
+   ===================================== */
+
+.demo-section {
+    background: var(--white);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: var(--radius-round);
+    box-shadow: var(--shadow-cute);
+    border: 3px solid var(--pink-light);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.demo-section:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-5px);
+    border-color: var(--pink-medium);
+}
+
+.demo-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(90deg, 
+        var(--pink-medium), 
+        var(--blue-medium), 
+        var(--yellow-medium), 
+        var(--purple-medium));
+    z-index: 1;
+}
+
+.demo-section h2 {
+    color: var(--pink-dark);
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px dotted var(--blue-light);
+}
+
+.demo-section h2 i {
+    background: var(--yellow-light);
+    padding: 8px;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--yellow-medium);
+}
+
+.demo-section h3 {
+    color: var(--blue-dark);
+    margin: 1.5rem 0 1rem 0;
+    font-size: 1.4rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.demo-section h3 i {
+    color: var(--pink-dark);
+}
+
+.info {
+    background: linear-gradient(135deg, var(--yellow-light) 0%, #fffacd 100%);
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius-small);
+    margin-bottom: 1.5rem;
+    border: 2px solid var(--yellow-medium);
+    font-size: 1rem;
+    color: var(--text-dark);
+    line-height: 1.6;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 10px rgba(255, 245, 157, 0.3);
+}
+
+.info i {
+    color: var(--pink-dark);
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.info strong {
+    color: var(--pink-dark);
+    font-weight: 700;
+}
+
+/* =====================================
+   GRIDS CUTE
+   ===================================== */
+
+.examples-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* =====================================
+   BOX DEMOS - PADDING UNIFORME CUTE
+   ===================================== */
+
+.box {
+    background: var(--gray-light);
+    border: 3px dashed var(--gray-medium);
+    border-radius: var(--radius-medium);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.box:hover {
+    border-color: var(--pink-medium);
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(255, 126, 179, 0.2);
+}
+
+.box::after {
+    content: '✨';
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: var(--white);
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    border: 2px solid var(--yellow-medium);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.box:hover::after {
+    opacity: 1;
+}
+
+.content {
+    color: var(--white);
+    border-radius: var(--radius-small);
+    text-align: center;
+    transition: all 0.3s ease;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent 40%, rgba(255, 255, 255, 0.2) 100%);
+}
+
+.content p {
+    margin: 0.3rem 0;
+    font-size: 0.95rem;
+    position: relative;
+    z-index: 1;
+}
+
+.content strong {
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* ⭐ PADDING UNIFORME - Colores cute */
+.padding-none {
+    padding: 0;
+    background: linear-gradient(135deg, #ff7eb3 0%, #ff4d94 100%);
+    border: 3px solid #ff4d94;
+}
+
+.padding-small {
+    padding: 15px;
+    background: linear-gradient(135deg, #7bd3ff 0%, #4fbfff 100%);
+    border: 3px solid #4fbfff;
+}
+
+.padding-medium {
+    padding: 30px;
+    background: linear-gradient(135deg, #a5d6a7 0%, #81c784 100%);
+    border: 3px solid #81c784;
+}
+
+.padding-large {
+    padding: 45px;
+    background: linear-gradient(135deg, #ce93d8 0%, #ba68c8 100%);
+    border: 3px solid #ba68c8;
+}
+
+/* ⭐ PADDING ASIMÉTRICO */
+.padding-vertical {
+    padding: 30px 15px;
+    background: linear-gradient(135deg, #ffef62 0%, #ffd54f 100%);
+    border: 3px solid #ffd54f;
+}
+
+.padding-horizontal {
+    padding: 15px 40px;
+    background: linear-gradient(135deg, #ff9ec5 0%, #ff7eb3 100%);
+    border: 3px solid #ff7eb3;
+}
+
+.padding-custom {
+    padding: 15px 25px 35px 45px;
+    background: linear-gradient(135deg, #a6e3ff 0%, #7bd3ff 100%);
+    border: 3px solid #7bd3ff;
+}
+
+/* =====================================
+   CASOS PRÁCTICOS - BOTONES CUTE
+   ===================================== */
+
+.buttons-demo {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    justify-content: center;
+}
+
+.btn {
+    background: linear-gradient(135deg, var(--pink-medium) 0%, var(--pink-dark) 100%);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(255, 126, 179, 0.3);
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s;
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(255, 126, 179, 0.4);
+    background: linear-gradient(135deg, var(--pink-dark) 0%, #ff4d94 100%);
+}
+
+.btn i {
+    font-size: 1.1rem;
+}
+
+.btn-small {
+    padding: 10px 22px;
+    font-size: 0.95rem;
+}
+
+.btn-medium {
+    padding: 14px 30px;
+    font-size: 1.05rem;
+}
+
+.btn-large {
+    padding: 18px 38px;
+    font-size: 1.15rem;
+}
+
+/* =====================================
+   CASOS PRÁCTICOS - INPUTS CUTE
+   ===================================== */
+
+.inputs-demo {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+    align-items: center;
+}
+
+.input {
+    border: 3px solid var(--blue-light);
+    border-radius: 20px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 400px;
+    background: var(--white);
+    transition: all 0.3s ease;
+    font-family: 'Nunito', sans-serif;
+    padding-left: 1.2rem;
+    box-shadow: inset 0 4px 10px rgba(166, 227, 255, 0.2);
+}
+
+.input:focus {
+    outline: none;
+    border-color: var(--pink-medium);
+    box-shadow: 0 0 0 4px rgba(255, 158, 197, 0.2),
+                inset 0 4px 10px rgba(166, 227, 255, 0.2);
+    transform: scale(1.02);
+}
+
+.input::placeholder {
+    color: var(--pink-medium);
+    font-weight: 500;
+}
+
+.input-small {
+    padding: 12px 18px;
+}
+
+.input-medium {
+    padding: 16px 22px;
+}
+
+.input-large {
+    padding: 20px 26px;
+}
+
+/* =====================================
+   CASOS PRÁCTICOS - CARDS CUTE
+   ===================================== */
+
+.cards-demo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.card {
+    background: var(--white);
+    border: 3px solid;
+    border-radius: var(--radius-round);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-cute);
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.card:hover {
+    transform: translateY(-8px) rotate(2deg);
+    box-shadow: var(--shadow-hover);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.8rem;
+    display: block;
+}
+
+.card h4 {
+    color: var(--pink-dark);
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.card p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.card-compact {
+    border-color: var(--blue-medium);
+    background: linear-gradient(135deg, var(--white) 0%, #f0f9ff 100%);
+}
+
+.card-comfortable {
+    border-color: var(--green-medium);
+    background: linear-gradient(135deg, var(--white) 0%, #f1f8e9 100%);
+}
+
+.card-spacious {
+    border-color: var(--purple-medium);
+    background: linear-gradient(135deg, var(--white) 0%, #f3e5f5 100%);
+}
+
+/* =====================================
+   PADDING Y BACKGROUNDS CUTE
+   ===================================== */
+
+.bg-demo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.bg-box {
+    background: linear-gradient(135deg, 
+        var(--pink-light) 0%, 
+        var(--blue-light) 50%, 
+        var(--yellow-light) 100%);
+    border-radius: var(--radius-round);
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px dashed var(--pink-medium);
+    position: relative;
+    overflow: hidden;
+}
+
+.bg-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 10px,
+        rgba(255, 255, 255, 0.3) 10px,
+        rgba(255, 255, 255, 0.3) 20px
+    );
+    opacity: 0.5;
+}
+
+.bg-no-padding {
+    padding: 0;
+}
+
+.bg-with-padding {
+    padding: 30px;
+}
+
+.inner-content {
+    background: var(--white);
+    color: var(--pink-dark);
+    padding: 1.2rem 1.8rem;
+    border-radius: var(--radius-medium);
+    font-weight: 700;
+    font-size: 1.1rem;
+    border: 3px solid var(--pink-medium);
+    box-shadow: 0 4px 15px rgba(255, 126, 179, 0.3);
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+/* =====================================
+   BOX-SIZING COMPARISON CUTE
+   ===================================== */
+
+.comparison-box {
+    text-align: center;
+    background: var(--white);
+    padding: 1.8rem;
+    border-radius: var(--radius-round);
+    border: 3px solid var(--blue-light);
+    transition: all 0.3s ease;
+    position: relative;
+    box-shadow: var(--shadow-cute);
+}
+
+.comparison-box:hover {
+    border-color: var(--pink-medium);
+    transform: translateY(-5px);
+}
+
+.comparison-box h3 {
+    margin-bottom: 1.5rem;
+    color: var(--blue-dark);
+    font-size: 1.3rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.sized-box {
+    width: 200px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, var(--pink-medium) 0%, var(--pink-dark) 100%);
+    color: white;
+    text-align: center;
+    border-radius: var(--radius-medium);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border: 3px solid white;
+    box-shadow: 0 4px 15px rgba(255, 126, 179, 0.3);
+}
+
+.sized-box:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.sized-box p {
+    margin: 0.4rem 0;
+    font-size: 0.95rem;
+    position: relative;
+    z-index: 1;
+}
+
+.highlight {
+    font-weight: 800;
+    font-size: 1.1rem;
+    background: rgba(255, 255, 255, 0.3);
+    padding: 0.8rem;
+    border-radius: var(--radius-small);
+    margin-top: 0.8rem;
+    border: 2px dashed white;
+    backdrop-filter: blur(5px);
+}
+
+/* ⭐ CONTENT-BOX */
+.content-box-demo {
+    box-sizing: content-box;
+    padding: 20px;
+    border-color: #ff7eb3;
+}
+
+/* ⭐ BORDER-BOX */
+.border-box-demo {
+    box-sizing: border-box;
+    padding: 20px;
+    border-color: #7bd3ff;
+}
+
+.explanation {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-top: 1rem;
+    padding: 0.8rem;
+    background: linear-gradient(135deg, var(--pink-light) 0%, rgba(255, 222, 235, 0.3) 100%);
+    border-radius: var(--radius-small);
+    border-left: 4px solid var(--pink-medium);
+}
+
+/* =====================================
+   INLINE VS BLOCK CUTE
+   ===================================== */
+
+.inline-padded {
+    padding: 6px 14px;
+    background: linear-gradient(135deg, var(--pink-medium) 0%, var(--pink-dark) 100%);
+    color: white;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 0 3px;
+    border: 2px solid white;
+    box-shadow: 0 2px 8px rgba(255, 126, 179, 0.3);
+}
+
+.inline-block-padded {
+    display: inline-block;
+    padding: 6px 14px;
+    background: linear-gradient(135deg, var(--blue-medium) 0%, var(--blue-dark) 100%);
+    color: white;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 0 3px;
+    border: 2px solid white;
+    box-shadow: 0 2px 8px rgba(123, 211, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.inline-block-padded:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 4px 15px rgba(123, 211, 255, 0.4);
+}
+
+.block-padded {
+    padding: 1.2rem;
+    background: linear-gradient(135deg, var(--yellow-light) 0%, var(--yellow-medium) 100%);
+    color: var(--text-dark);
+    margin: 1.2rem 0;
+    border-radius: var(--radius-medium);
+    font-weight: 600;
+    border: 3px dashed var(--yellow-dark);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 239, 98, 0.3);
+    text-align: center;
+}
+
+.block-padded:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 239, 98, 0.4);
+    border-style: solid;
+}
+
+/* =====================================
+   CÓDIGO DE REFERENCIA CUTE
+   ===================================== */
+
+.code-section {
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
+    color: var(--white);
+    border: 3px solid var(--pink-medium);
+}
+
+.code-section h2 {
+    color: var(--pink-light);
+    border-bottom: 2px dotted var(--blue-light);
+    padding-bottom: 0.8rem;
+}
+
+.code-section h2 i {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: var(--pink-light);
+    color: var(--pink-light);
+}
+
+pre {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 1.8rem;
+    border-radius: var(--radius-medium);
+    overflow-x: auto;
+    font-family: 'Comic Neue', 'Courier New', monospace;
+    line-height: 1.8;
+    font-size: 1rem;
+    border: 3px dashed var(--blue-light);
+    box-shadow: inset 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+pre::before {
+    content: '💻';
+    position: absolute;
+    top: -15px;
+    right: 15px;
+    background: var(--pink-dark);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: 2px solid white;
+}
+
+code {
+    color: #ffd6e7;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* =====================================
+   RESPONSIVE CUTE
+   ===================================== */
+
+@media (max-width: 900px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    h1 {
+        font-size: 2.2rem;
+        padding: 0.4rem 1.5rem;
+    }
+    
+    .demo-section {
+        padding: 1.8rem 1.5rem;
+    }
+    
+    .examples-grid,
+    .cards-demo {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 1.5rem 0.5rem;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .subtitle {
+        margin-bottom: 2.5rem;
+        padding: 0.8rem 1.2rem;
+        font-size: 1rem;
+    }
+    
+    .demo-section {
+        padding: 1.5rem 1.2rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .demo-section h2 {
+        font-size: 1.5rem;
+    }
+    
+    .examples-grid,
+    .cards-demo {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .buttons-demo {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.8rem;
+    }
+    
+    .btn {
+        width: 100%;
+        max-width: 250px;
+    }
+    
+    .comparison-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .bg-demo {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+        padding: 0.3rem 1rem;
+    }
+    
+    .demo-section h2 {
+        font-size: 1.3rem;
+    }
+    
+    .content {
+        min-height: 90px;
+    }
+    
+    .btn {
+        padding: 10px 18px !important;
+    }
+    
+    .sized-box {
+        width: 180px;
+    }
+    
+    .card {
+        padding: 1.2rem;
+    }
+}
+
+/* =====================================
+   ANIMACIONES Y EFECTOS CUTE
+   ===================================== */
+
+.demo-section {
+    animation: bounceIn 0.6s ease-out;
+}
+
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: translateY(30px) scale(0.9);
+    }
+    50% {
+        transform: translateY(-10px) scale(1.02);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Retrasos para cada sección */
+.demo-section:nth-child(2) { animation-delay: 0.1s; }
+.demo-section:nth-child(3) { animation-delay: 0.2s; }
+.demo-section:nth-child(4) { animation-delay: 0.3s; }
+.demo-section:nth-child(5) { animation-delay: 0.4s; }
+.demo-section:nth-child(6) { animation-delay: 0.5s; }
+.demo-section:nth-child(7) { animation-delay: 0.6s; }
+
+/* Efecto de rebote en hover */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.box:hover .content {
+    animation: bounce 0.5s ease;
+}
+
+/* Decoraciones flotantes */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 30%, rgba(255, 158, 197, 0.1) 2px, transparent 2px),
+        radial-gradient(circle at 80% 70%, rgba(123, 211, 255, 0.1) 2px, transparent 2px),
+        radial-gradient(circle at 40% 80%, rgba(255, 239, 98, 0.1) 2px, transparent 2px),
+        radial-gradient(circle at 60% 20%, rgba(206, 147, 216, 0.1) 2px, transparent 2px);
+    background-size: 100px 100px;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* =====================================
+   MEJORAS TIPOGRÁFICAS CUTE
+   ===================================== */
+
+p:not(.subtitle):not(.info) {
+    color: var(--text-dark);
+    line-height: 1.7;
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+}
+
+.demo-section > p {
+    color: var(--text-light);
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+/* Emojis decorativos */
+p::selection, span::selection {
+    background-color: var(--pink-light);
+    color: var(--text-dark);
+}
+
+/* Separador cute entre secciones */
+.demo-section + .demo-section {
+    margin-top: 2rem;
+    border-top: 3px dotted var(--pink-light);
+    padding-top: 2rem;
+}
+
+/* =====================================
+   EFECTOS ESPECIALES CUTE
+   ===================================== */
+
+/* Estrellas parpadeantes */
+@keyframes twinkle {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}
+
+.box::after {
+    animation: twinkle 2s infinite;
+}
+
+/* Efecto de confeti al hacer hover en botones */
+.btn:hover::after {
+    content: '🎉';
+    position: absolute;
+    right: -15px;
+    top: -15px;
+    font-size: 1.2rem;
+    animation: confetti 0.5s ease-out;
+}
+
+@keyframes confetti {
+    0% { transform: translateY(0) rotate(0); opacity: 0; }
+    50% { transform: translateY(-20px) rotate(180deg); opacity: 1; }
+    100% { transform: translateY(0) rotate(360deg); opacity: 0; }
+}
+
+/* Efecto de latido para elementos importantes */
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    25% { transform: scale(1.1); }
+    50% { transform: scale(1); }
+    75% { transform: scale(1.05); }
+}
+
+.highlight {
+    animation: heartbeat 2s infinite;
+}
+
+/* =====================================
+   MEJORAS DE ACCESIBILIDAD
+   ===================================== */
+
+.btn:focus,
+.input:focus {
+    outline: 3px solid var(--yellow-dark);
+    outline-offset: 2px;
+}
+
+/* Contraste mejorado */
+@media (prefers-contrast: high) {
+    :root {
+        --pink-dark: #ff0066;
+        --blue-dark: #0066cc;
+        --text-dark: #000000;
+    }
+}
+
+/* Animaciones reducidas */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* =====================================
+   NOTAS EDUCATIVAS (mantenidas igual)
+   ===================================== */
+
+/*
+📚 CONCEPTOS CLAVE DEL PADDING:
+
+1. El padding crea espacio DENTRO del elemento,
+   entre el contenido y el borde
+
+2. El background se extiende hasta el padding
+   (no llega hasta el margin)
+
+3. Con box-sizing: content-box (defecto):
+   - El padding se SUMA al width/height
+   - width: 200px + padding: 20px = 240px total
+
+4. Con box-sizing: border-box (recomendado):
+   - El padding se RESTA del width/height
+   - width: 200px + padding: 20px = 200px total
+
+5. Valores:
+   - padding: 20px; (todos los lados)
+   - padding: 10px 20px; (vertical | horizontal)
+   - padding: 10px 20px 30px 40px; (T R B L)
+
+6. Unidades:
+   - px (píxeles fijos)
+   - rem/em (relativos al font-size)
+   - % (relativo al ancho del padre)
+
+⭐ BEST PRACTICE:
+Usa box-sizing: border-box globalmente:
+* { box-sizing: border-box; }
+*/
